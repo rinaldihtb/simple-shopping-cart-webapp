@@ -1,0 +1,34 @@
+.dialog-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    display: grid;
+    place-items: center;
+    padding: 18px;
+    background: rgba(24, 33, 40, 0.48);
+}
+
+.dialog {
+    width: min(420px, 100%);
+    padding: 24px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 24px 60px rgba(31, 41, 51, 0.22);
+}
+
+.dialog h2 {
+    margin: 0 0 10px;
+    color: #23313b;
+    letter-spacing: 0;
+}
+
+.dialog p {
+    margin: 0 0 22px;
+    color: #52616b;
+}
+
+.dialog-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
